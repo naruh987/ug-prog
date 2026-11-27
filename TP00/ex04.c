@@ -4,7 +4,6 @@ int T;
 T = 90000000;
     
     int heure = T /3600;
-    int reste = T % 3600;
     int minute = T /60;
     int seconde = T % 60;
     
