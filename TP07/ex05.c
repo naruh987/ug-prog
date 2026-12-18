@@ -1,21 +1,16 @@
-int	ft_strstr(char *src, char *search)
+char	*ft_substr(char *str, int start, int length)
 {
-	int	i;
-	int	j;
+	int	len;
 
-	if (!src || !search)
+	if (!str)
 		return (0);
-	if (search[0] == '\0')
-		return (1);
-	i = 0;
-	while (src[i])
-	{
-		j = 0;
-		while (src[i + j] && search[j] && src[i + j] == search[j])
-			j++;
-		if (search[j] == '\0')
-			return (1);
-		i++;
-	}
-	return (0);
+	len = 0;
+	while (str[len])
+		len++;
+	if (start < 0 || start >= len || length <= 0)
+		return (str + len);
+	if (length < len - start)
+		str[start + length] = '\0';
+	return (str + start);
 }
+
