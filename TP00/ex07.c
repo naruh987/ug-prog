@@ -1,52 +1,38 @@
 #include <stdio.h>
 
-int main(void) {
-    int age = 2;
-    int joueurs = 3;
-    int adulte = 0;
-    int reservation = 1;
-    
-    if(reservation == 0)
-    {
-        printf("Réservation obligatoire");
-    }
-    else if( joueurs < 2)
-    {
-        printf("Groupe trop petit");
-    }
-    else if(joueurs > 6)
-    {
-         printf("Groupe trop grand");
-    }
-    else if(age < 10)
-    {
-        printf("Accès refusé");
-    }
-    else if(age > 10)
-    {
-        if(adulte = 0 || joueurs >= 3)
-        {
-           printf("Accès autorisé");
-        }
-    }
-    else if( age > 14)
-    {
-        if(joueurs >= 4)
-        {
-            printf("Accès autorisé");
-        }
-        else if(adulte = 1)
-        {
-             printf("Accès autorisé");
-        }
-    } 
-    else if(age >= 18)
-    {
-         printf("Accès autorisé");
-    }
+int	main(void)
+{
+	int	age = 15;
+	int	joueurs = 3;
+	int	adulte = 0;
+	int	reservation = 1;
 
-       
-    
-    
-    return 0;
+	if (reservation == 0)
+		printf("Réservation obligatoire\n");
+	else if (joueurs < 2)
+		printf("Groupe trop petit\n");
+	else if (joueurs > 6)
+		printf("Groupe trop grand\n");
+	else if (age < 10)
+		printf("Accès refusé\n");
+	else if (age <= 13)
+	{
+		if (adulte == 1 && joueurs >= 3)
+			printf("Accès autorisé\n");
+		else
+			printf("Accès refusé\n");
+	}
+	else if (age <= 17)
+	{
+		if (joueurs >= 4 || adulte == 1)
+			printf("Accès autorisé\n");
+		else
+			printf("Accès refusé\n");
+	}
+	else
+		printf("Accès autorisé\n");
+	return (0);
 }
+
+    
+    
